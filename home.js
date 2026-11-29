@@ -6,7 +6,7 @@
 const PORTADA = [
   "imgs_principales/Luna_Go_.jpg",
   "imgs_principales/nuestra_madre_mural_24.jpg",
-  "imgs_principales/IMG_5989.JPG.jpg",
+  "imgs_principales/IMG_5989.jpg",
 ];
 
 (function () {

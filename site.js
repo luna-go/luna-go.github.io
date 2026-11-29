@@ -22,9 +22,14 @@
     <header class="site-header">
       <a class="wordmark" href="index.html" aria-label="Luna Go — Inicio">LUNA GO</a>
       <nav class="nav" aria-label="Navegacion principal">
-        <a class="nav-link" href="about.html">Sobre mi</a>
-        ${cats}
-        
+         ${cats}
+         <div class="nav-item" data-menu>
+          <button class="nav-trigger" aria-haspopup="true" aria-expanded="false">Sobre mí</button>
+          <div class="dropdown" role="menu">
+            <a role="menuitem" href="cv.html">CV</a>
+            <a role="menuitem" href="feed.html">Feed</a>
+          </div>
+        </div>
         <a class="nav-link" href="tienda.html">Tienda</a>
         <a class="nav-link" href="blog.html">Blog</a>
       </nav>
@@ -66,7 +71,9 @@
         c.anios.map(y => `<a href="galeria.html?cat=${c.slug}&anio=${y}">${y}</a>`).join('')
       }</div></div>`
     ).join('') +
-    `<a class="mobile-link" href="about.html">About</a>` +
+        `<div class="mobile-group"><span>Sobre mí</span><div class="yrs">` +
+      `<a href="cv.html">CV</a><a href="feed.html">Feed</a>` +
+    `</div></div>` +
     `<a class="mobile-link" href="tienda.html">Tienda</a>` +
     `<a class="mobile-link" href="blog.html">Blog</a>` +
     ((SITE.redes && SITE.redes.length)

@@ -745,3 +745,20 @@ body{
 
 .v-bar{ display: flex; align-items: flex-end; justify-content: space-between; gap: 1.5rem; }
 .gdots{ flex: 0 0 auto; padding-bottom: .35rem; }
+
+/* CV */
+.cv{ margin-top: 2.5rem; }
+.cv-sec{ margin-bottom: 2.2rem; }
+.cv-sec-title{ font-family: var(--font-body); font-weight: 400; font-size: .72rem; letter-spacing: .22em; text-transform: uppercase; color: var(--slate); padding-bottom: .6rem; margin-bottom: .9rem; border-bottom: 1px solid var(--hair); }
+.cv-list{ list-style: none; display: flex; flex-direction: column; gap: .7rem; }
+.cv-row{ display: flex; gap: 1.2rem; align-items: baseline; }
+.cv-anio{ flex: 0 0 3.5rem; font-size: .82rem; letter-spacing: .1em; color: var(--muted); font-variant-numeric: tabular-nums; }
+.cv-txt{ color: #4a496a; line-height: 1.5; }
+
+/* FEED (widget automático) */
+.feed-page{ max-width: 60rem; margin: 0 auto; padding: clamp(2rem, 6vh, 4rem) var(--edge) 4rem; }
+.feed-embed{ margin-top: 2rem; }
+.feed-placeholder{ text-align: center; color: var(--muted); font-style: italic; padding: 3rem 0; }
+.feed-placeholder span{ font-style: normal; font-size: .8rem; letter-spacing: .1em; color: var(--periwinkle); }
+@media (max-width: 600px){ .cv-anio{ flex-basis: 3rem; } }
+

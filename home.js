@@ -4,9 +4,9 @@
    (No usa las obras destacadas.)
    ============================================================ */
 const PORTADA = [
-  "imgs_principales/Luna_Go_.jpg",
+  "imgs_principales/el_viaje.jpg",
   "imgs_principales/nuestra_madre_mural_24.jpg",
-  "imgs_principales/IMG_5989.jpg",
+  "imgs_principales/desde_ninos.jpg",
 ];
 
 (function () {

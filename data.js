@@ -34,6 +34,16 @@ const ABOUT = {
     <p>Ha realizado murales como <em>“Sin Mirar Atrás”</em> en el Reclusorio Femenil de Tanivet, Oaxaca, y <em>“Vivas y Libres”</em> en el Instituto de la Mujer Oaxaqueña, así como proyectos de ilustración para Ora World Mandala. Participó en exposiciones colectivas como <em>“Apuntes de Luz”</em> en Madrid (2025) y en festivales internacionales de muralismo en México.</p>
   
   `,
+  cv: [
+    { seccion: "Exposiciones", items: [
+      { anio: "2026", texto: "«Entre nopales», individual, Galería X · Oaxaca" },
+      { anio: "2025", texto: "Colectiva de primavera, Centro Cultural Y · CDMX" },
+    ]},
+    { seccion: "Formación", items: [
+      { anio: "2020", texto: "Licenciatura en Artes Visuales, UNAM" },
+    ]},
+  ],
+  cvPdf: "",
 };
 
 /* Categorías y años que aparecen en el menú --------------------------------- */

@@ -1,5 +1,7 @@
-// ==================== ILUSTRACIÓN ====================
-const ILUSTRACIONES = [
+/* ============================================================
+   LUNA GO — OBRAS DE ILUSTRACIÓN
+   ============================================================ */
+const OBRAS_ILUSTRACION = [
   // 2026
   {
     titulo: "Sin nombre",
@@ -50,7 +52,7 @@ Entre escombros, entre más vida`,
     lugar: "Madrid, España",
     cat: "ilustracion",
     medida: "",
-    descripcion: `Es fundamental para mí transitar por los caminos de la sinceridad para no perder mi esencia. A menudo me pregunto: ¿dónde estoy? Cierro los ojos y trato de confiar en mi intuición, aunque a veces las lágrimas y los recuerdos me acompañen. No olvido que mis raíces oaxaqueñas, alegrías, tristezas, decepciones, logros, caídas, afirmaciones, dudas y, sobre todo, las personas que amo son mi hilo de Ariadna para encontrarme si me pierdo en este camino, el cual me va modelando como mujer y como habitante de este planeta.´,
+    descripcion: `Es fundamental para mí transitar por los caminos de la sinceridad para no perder mi esencia. A menudo me pregunto: ¿dónde estoy? Cierro los ojos y trato de confiar en mi intuición, aunque a veces las lágrimas y los recuerdos me acompañen. No olvido que mis raíces oaxaqueñas, alegrías, tristezas, decepciones, logros, caídas, afirmaciones, dudas y, sobre todo, las personas que amo son mi hilo de Ariadna para encontrarme si me pierdo en este camino, el cual me va modelando como mujer y como habitante de este planeta.`,
     img: "obras/24/el_viaje_ilustracion_24.jpg",
     destacada: false,
     venta: false,
@@ -63,7 +65,7 @@ Entre escombros, entre más vida`,
     lugar: "Ciudad de México, México",
     cat: "ilustracion",
     medida: "",
-    descripcion: `Se lleva tiempo para crecer, como el crecimiento lento de un cactus en el árido desierto mexicano, esta ilustración celebra la capoeira como un arte de perseverancia y paciencia en tiempos de incertidumbre, cambio climáticoy guerras, ¡Nunca dejemos de jugar y aprender!
+    descripcion: `Se lleva tiempo para crecer, como el crecimiento lento de un cactus en el árido desierto mexicano, esta ilustración celebra la capoeira como un arte de perseverancia y paciencia en tiempos de incertidumbre, cambio climático y guerras, ¡Nunca dejemos de jugar y aprender!
 
 Ilustración para Espacio de Angola, Contramestra Lucy y Profesor Chepo, para la Oficina con el Mestre Moraes.`,
     img: "obras/24/pra_crecer_se_leva_tempo_ilustracion_24.jpg",

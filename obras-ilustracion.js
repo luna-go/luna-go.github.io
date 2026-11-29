@@ -1,7 +1,7 @@
 /* ============================================================
    LUNA GO — OBRAS DE ILUSTRACIÓN
    ============================================================ */
-const OBRAS_ILUSTRACION = [
+const ILUSTRACIONES = [
   // 2026
   {
     titulo: "Sin nombre",

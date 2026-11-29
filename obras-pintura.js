@@ -197,7 +197,7 @@ Está vez he pintado un autorretrato de cuando era niña bailando el vals en el 
     descripcion: `Desde que era niña, recuerdo que la fiesta y las calendas han sido fundamentales en mi formación como ser humano que habita este planeta.
 
 La fiesta funciona como un punto de encuentro, un espacio donde se teje comunidad y donde el trabajo cotidiano cobra sentido. En ella, los esfuerzos individuales se transforman en celebración colectiva; el tiempo y el trabajo se resignifican cuando se comparten.`,
-    img: "obras/25/desde_niñxs_festejamos(teotitlan_del_valle)_pintura_25.jpg",
+    img: "obras/25/desde_ninxs_festejamos_pintura_25.jpg",
     destacada: false,
     venta: false,
     precio: ""

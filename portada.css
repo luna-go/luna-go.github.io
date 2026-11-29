@@ -1,0 +1,87 @@
+/* PORTADA a pantalla completa (solo la página de inicio) */
+.home, .home body{ height: 100%; }
+.home .hero{
+  position: relative;
+  height: 100vh;
+  height: 100svh;
+  min-height: 24rem;
+  margin: 0; padding: 0;
+  display: block; overflow: hidden;
+  background: #16142e;
+}
+.home .stage{
+  position: absolute; inset: 0;
+  border: 0; border-radius: 0; box-shadow: none; background: #16142e;
+}
+.home .slide{
+  position: absolute; inset: 0;
+  opacity: 0; visibility: hidden; transform: none;
+  transition: opacity 1.2s ease, visibility 1.2s;
+}
+.home .slide.is-active{ opacity: 1; visibility: visible; }
+.home .slide img.art{
+  width: 100%; height: 100%;
+  object-fit: cover;
+  display: block; cursor: default;
+}
+.portada-vacia{
+  position: absolute; inset: 0;
+  display: flex; align-items: center; justify-content: center;
+  text-align: center; padding: 2rem;
+  color: #cfc9e0; font-family: var(--font-display); font-style: italic; font-size: 1.3rem;
+}
+
+/* cabecera transparente, encima de la imagen */
+.home .site-header{
+  position: fixed; top: 0; left: 0; right: 0;
+  background: transparent; border-bottom: 0;
+  backdrop-filter: none; -webkit-backdrop-filter: none;
+}
+.home .hero::before{
+  content: ""; position: absolute; top: 0; left: 0; right: 0; height: 7rem;
+  background: linear-gradient(to bottom, rgba(0,0,0,.38), transparent);
+  z-index: 50; pointer-events: none;
+}
+.home .site-header .wordmark,
+.home .site-header .nav-link,
+.home .site-header .nav-trigger,
+.home .site-header .menu-toggle{ color: #fff; }
+.home .site-header .nav-link:hover,
+.home .site-header .nav-trigger:hover,
+.home .site-header .nav-item:hover .nav-trigger,
+.home .site-header .nav-item.open .nav-trigger{ color: #fff; }
+.home .site-header .dropdown a{ color: var(--muted); }
+.home .site-header .dropdown a:hover{ color: var(--ink); }
+
+/* flechas sutiles en blanco */
+.home .arrow{
+  position: absolute; top: 50%; transform: translateY(-50%);
+  z-index: 40; width: 3.5rem; height: 3.5rem;
+  display: grid; place-items: center;
+  background: none; border: 0; cursor: pointer;
+  color: rgba(255,255,255,.65);
+  opacity: 0; transition: opacity .35s ease, color .3s ease;
+}
+.home .hero:hover .arrow{ opacity: 1; }
+.home .arrow:hover, .home .arrow:focus-visible{ opacity: 1; color: #fff; }
+.home .arrow.prev{ left: .75rem; }
+.home .arrow.next{ right: .75rem; }
+.home .arrow svg{ width: 28px; height: 28px; }
+
+/* puntos abajo centrados */
+.home .dots{
+  position: absolute; bottom: 1.6rem; left: 50%; transform: translateX(-50%);
+  z-index: 40; display: flex; gap: .6rem;
+}
+.home .dots button{
+  width: 8px; height: 8px; padding: 0; border: 0; border-radius: 50%;
+  background: rgba(255,255,255,.5); cursor: pointer;
+  transition: background .3s ease, transform .3s ease;
+}
+.home .dots button:hover{ background: rgba(255,255,255,.8); }
+.home .dots button[aria-current="true"]{ background: #fff; transform: scale(1.3); }
+
+/* en la portada ocultamos el pie para que sea 100% pantalla */
+.home .site-footer{ display: none; }
+
+@media (max-width: 860px){ .home .arrow{ opacity: 1; } }

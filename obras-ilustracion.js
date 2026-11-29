@@ -1,6 +1,5 @@
 // ==================== ILUSTRACIÓN ====================
 const ILUSTRACIONES = [
-
   // 2026
   {
     titulo: "Sin nombre",

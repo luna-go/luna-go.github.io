@@ -27,7 +27,7 @@ Entre escombros, entre más vida`,
     cat: "ilustracion",
     medida: "",
     descripcion: "",
-    img: "obras/24/fiesta_oaxaqueña_ilustracion_24.jpg",
+    img: "obras/24/fiesta_oaxaquena_ilustracion_24.jpg",
     destacada: false,
     venta: false,
     precio: ""

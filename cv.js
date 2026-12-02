@@ -45,3 +45,35 @@
     cv +
     pdf;
 })();
+
+/* ============================================================
+   MAPA DE MURALES (Leaflet + OpenStreetMap)
+   Marca cada mural que tenga "coords: [lat, lng]" en obras-mural.js.
+   ============================================================ */
+(function () {
+  const wrap  = document.getElementById('mapaWrap');
+  const mapEl = document.getElementById('mapa-murales');
+  if (!wrap || !mapEl || typeof L === 'undefined') return;
+
+  const murales = (typeof MURALES !== 'undefined' ? MURALES : [])
+    .filter(m => Array.isArray(m.coords) && m.coords.length === 2);
+
+  if (!murales.length) { wrap.hidden = true; return; }
+  wrap.hidden = false;
+
+  const map = L.map(mapEl, { scrollWheelZoom: false });
+  L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+    attribution: '&copy; OpenStreetMap',
+    maxZoom: 19
+  }).addTo(map);
+
+  const puntos = [];
+  murales.forEach(m => {
+    L.marker(m.coords).addTo(map)
+      .bindPopup(`<strong>${m.titulo}</strong>${m.lugar ? '<br>' + m.lugar : ''}`);
+    puntos.push(m.coords);
+  });
+
+  if (puntos.length === 1) map.setView(puntos[0], 13);
+  else map.fitBounds(puntos, { padding: [40, 40] });
+})();

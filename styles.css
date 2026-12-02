@@ -762,3 +762,6 @@ body{
 .feed-placeholder span{ font-style: normal; font-size: .8rem; letter-spacing: .1em; color: var(--periwinkle); }
 @media (max-width: 600px){ .cv-anio{ flex-basis: 3rem; } }
 
+.mapa-wrap{ margin-top: 3rem; }
+#mapa-murales{ height: 420px; width: 100%; margin-top: 1rem; border-radius: 2px; z-index: 0; }
+
